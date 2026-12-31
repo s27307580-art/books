@@ -718,7 +718,7 @@ button, input { font: inherit; }
   border: 1.5px solid var(--line);
   background: #F7F4EC;
   color: var(--ink);
-  font-size: .86rem;
+  font-size: .8rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 .url-input:focus { outline: none; border-color: var(--green-500); background: var(--paper); }
@@ -868,7 +868,7 @@ button, input { font: inherit; }
 /* ============ RESPONSIVE ============ */
 @media (min-width: 900px) {
   .book-grid { grid-template-columns: 1fr 1fr; gap: 26px; }
-  .share-grid { grid-template-columns: .9fr 1.1fr; }
+  .share-grid { grid-template-columns: 1fr 1fr; }
   .book-cover { width: 148px; }
 }
 
@@ -896,6 +896,12 @@ button, input { font: inherit; }
   .author-avatar { width: 64px; height: 64px; font-size: 1.55rem; }
   .share-card { padding: 20px 16px; }
   .hero-url-text { font-size: .74rem; }
+}
+
+@media (max-width: 480px) {
+  .brand { font-size: .95rem; }
+  .nav-link { display: none; }
+  .nav-cta { margin-left: 0; padding: 8px 14px; }
 }
 
 @media (max-width: 380px) {
